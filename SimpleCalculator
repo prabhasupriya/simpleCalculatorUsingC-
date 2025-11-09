@@ -1,0 +1,23 @@
+#include<iostream>
+#include<cmath>
+
+using namespace std;
+int main() {
+    /*
+    Simple calculatior 
+    */
+    cout << " Simple Calculator " << endl;
+    double number ;
+    cout << " Enter first Number ";
+    cin >> number;
+    
+    double Secondnumber ;
+    cout << "Enter the second number ";
+    cin >> Secondnumber ;
+    
+    cout << " tHE ADDITION BETWEEN TWO NUMBERS " << number + Secondnumber << endl ;
+    cout << "SUbtraction between numbers : " << number - Secondnumber << endl ;
+    cout<< " MUltiplication of two numbers " << number * Secondnumber << endl ;
+    cout<< "division of two numbers " << number / Secondnumber ;
+    
+}
